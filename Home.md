@@ -22,11 +22,11 @@ In this meeting we discussed the model-categories that the API will cover. We ch
 #### Meeting 2.
 In this meeting we discussed the risk of importing ONNX models into opencv, as well as the possibility of implementing some of the onnx layers/operations that might be missing in the opencv library. We also decided one model to export for each category:
 
-* Landmark Detection: AlphaPose -> 
-* Image Generation: DeblurGan -> 
-* Object Detection: YOLOv3 ->
-* Classification: Attend & Rectify ->
-* Semantic Segmentation: Semantic Segmentation on MIT ADE20k dataset ->
+* Landmark Detection: AlphaPose -> https://github.com/MVIG-SJTU/AlphaPose/tree/pytorch
+* Image Generation: DeblurGan -> https://github.com/KupynOrest/DeblurGAN
+* Object Detection: YOLOv3 -> https://github.com/eriklindernoren/PyTorch-YOLOv3
+* Classification: Attend & Rectify -> https://github.com/prlz77/attend-and-rectify
+* Semantic Segmentation: Semantic Segmentation on MIT ADE20k dataset -> https://github.com/CSAILVision/semantic-segmentation-pytorch
 
 We set the following tasks for the next week:
 
