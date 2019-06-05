@@ -26,7 +26,7 @@ In this meeting we discussed the risk of importing ONNX models into opencv, as w
 * Image Generation: DeblurGan -> https://github.com/KupynOrest/DeblurGAN
 * Object Detection: YOLOv3 -> https://github.com/eriklindernoren/PyTorch-YOLOv3
 * Classification: Attend & Rectify -> https://github.com/prlz77/attend-and-rectify
-* Semantic Segmentation: Semantic Segmentation on MIT ADE20k dataset -> https://github.com/CSAILVision/semantic-segmentation-pytorch
+* Semantic Segmentation: MIT ADE20k -> https://github.com/CSAILVision/semantic-segmentation-pytorch
 
 We set the following tasks for the next week:
 
