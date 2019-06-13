@@ -10,7 +10,7 @@ The OpenCV's DNN Module allows us to run inference on a pre-trained Deep Neural 
 
 ### API UML 
 
-![image](https://drive.google.com/uc?export=view&id=1Q2_uOOcVuvgFb4WMYgP5I5rg3Sd5XFPi =500x)
+![image](https://drive.google.com/uc?export=view&id=1Q2_uOOcVuvgFb4WMYgP5I5rg3Sd5XFPi)
 
 As you can see we tried to make the API really simple to simplify the interaction with users that may be new to the Deep Learning scheme.
 
