@@ -6,11 +6,11 @@ This is a Gsoc Project that intends to add an easy-to-use, user-friendly, high-l
 
 ### Why
 
-The OpenCV's DNN Module allows us to run inference on a pre-trained Deep Neural Network in order to accomplish high end vision tasks with just a few lines of code. However OpenCV's model zoo needs some new additions. Models that have acquired State-of-the-art (SOTA) in different computer vision tasks are somewhat lacking in the model family that is currently listed in the OpenCV repository. This gives rise to the necessity of adding new, powerful models to the list. The goal of this project is to curate more models for ease of use by the OpenCV DNN module and put them in a place where they can be easily accessed such as LFS on Git. Moreover the lack of a high-level, user-friendly API might discourage users that lack expertise when it comes to using DNNs.
+The OpenCV's DNN Module allows us to run inference on a pre-trained Deep Neural Network in order to accomplish high end vision tasks with just a few lines of code. However OpenCV's model zoo needs some new additions is not very vast. This gives rise to the necessity of adding new, powerful models to the list. The goal of this project is to curate more models for ease of use by the OpenCV DNN module and put them in a place where they can be easily accessed such as LFS on Git. Moreover the lack of a high-level, user-friendly API might discourage users that lack expertise when it comes to using DNNs.
 
 ### API UML 
 
-![image](https://drive.google.com/uc?export=view&id=1Q2_uOOcVuvgFb4WMYgP5I5rg3Sd5XFPi)
+<img src="https://drive.google.com/uc?export=view&id=1Q2_uOOcVuvgFb4WMYgP5I5rg3Sd5XFPi" width="2000" height="500"/>
 
 As you can see we tried to make the API really simple to simplify the interaction with users that may be new to the Deep Learning scheme.
 
