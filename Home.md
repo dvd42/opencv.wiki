@@ -50,7 +50,7 @@ In this meeting we set the following tasks for the next week:
 #### Meeting 4
 In this meeting we set the following tasks for next week:
 
-1. Implement the Instance Norm layer for the OpenCV ONNX importer.
+1. Implement the Instance Norm layer for the OpenCV ONNX importer in order to stablish an estimate of how long it takes to add one layer/op to the importer. This is important to estimate the amount of future work for the GSoC
 
 ### Meeting 5
 After some problems with the [PR](https://github.com/opencv/opencv/pull/14858) about the Instance Norm layer implementation we decided to wait for feedback on how to continue the implementation and carry on with the following tasks:
