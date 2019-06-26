@@ -46,3 +46,17 @@ In this meeting we set the following tasks for the next week:
 1. Open the following [issue](https://github.com/opencv/opencv/issues/14772) referencing how the ONNX importer approaches the opset coverage and create the following [PR](https://github.com/opencv/opencv/pull/14791).
 2. Start exporting the models from PyTorch to ONNX.
 3. Test if every model can be imported by OpenCV and list the unsupported ops each of them has in order to evaluate whether to change the model or not.
+
+#### Meeting 4
+In this meeting we set the following tasks for next week:
+
+1. Implement the Instance Norm layer for the OpenCV ONNX importer.
+
+### Meeting 5
+After some problems with the [PR](https://github.com/opencv/opencv/pull/14858) about the Instance Norm layer implementation we decided to wait for feedback on how to continue the implementation and carry on with the following tasks:
+
+1. Open an [Issue](https://github.com/opencv/opencv/issues/14902) referencing the need of a Clip operation in the OpenCV ONNX importer before starting to implement the entire operation to avoid what happened with the previous PR.
+2. Create a list of all the missing layers/operations which are present in the models we want to import.
+3. Schedule a meeting with the Intel team which is implementing the high-level Dnn API.
+
+
