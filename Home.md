@@ -52,21 +52,21 @@ In this meeting we set the following tasks for next week:
 
 1. Implement the Instance Norm layer for the OpenCV ONNX importer in order to stablish an estimate of how long it takes to add one layer/op to the importer. This is important to estimate the amount of future work for the GSoC
 
-### Meeting 5
+#### Meeting 5
 After some problems with the [PR](https://github.com/opencv/opencv/pull/14858) about the Instance Norm layer implementation we decided to wait for feedback on how to continue the implementation and carry on with the following tasks:
 
 1. Open an [Issue](https://github.com/opencv/opencv/issues/14902) referencing the need of a Clip operation in the OpenCV ONNX importer before starting to implement the entire operation to avoid what happened with the previous PR.
 2. Create a list of all the missing layers/operations which are present in the models we want to import.
 3. Schedule a meeting with the Intel team which is implementing the high-level Dnn API.
 
-### Metting with Intel Team
+#### Metting with Intel Team
 Here are the notes from the meeting:
 We agreed to expand the High-Level API once the new OpenCV version is out and the high-level API PR is merged by the Intel team.
 We will start expanding the API with a Generative Module and a Segmentation Module. We discussed some of the problems found when importing some of the proposed models and Diego(a.k.a me) will open an Issue for each of them so that the OpenCv team can reproduce the issue and propose a solution if possible.
 Lastly, Diego will make a PR on OpenCv_extra providing some test data for the instance norm implementation since combining MVN + BN did not give the desired results and open a PR with the Clip operation implementation for ONNX reusing Relu6 layer as described in this issue. 
 
 
-### Meeting 6
+#### Meeting 6
 After some feedback on the InstanceNorm layer implementation we managed to implement it sucessfully and updated the [PR](https://github.com/opencv/opencv/pull/14858). We implemented the Clip operation as well and opened a [PR](https://github.com/opencv/opencv/pull/14959). Both of these PRs have been merged into master already. We created a list referencing the problems found when exporting each of the desired models and opened an [issue](https://github.com/opencv/opencv/issues/14984) explaining the situation. 
 Lastly, we set the following tasks for the next week:
 
