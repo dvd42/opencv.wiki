@@ -72,3 +72,50 @@ Lastly, we set the following tasks for the next week:
 
 1. Start implementing the generation module for the high level API and create a small example of its usage.
 2. Follow the same procedure for the segmentation module as in the task before
+
+
+#### Meeting 7
+After the implementation of the generation and segmentation modules, which can be found in this [PR](https://github.com/opencv/opencv/pull/15081) and in this [PR](https://github.com/opencv/opencv/pull/15082) respectively we decided to go ahead with the keypoints module. Setting the following final tasks:
+
+1. Create the keypoints module
+2. Create a PR with samples and tutorials for every existing module in the API.
+
+
+### Summary
+So at the end of the project we have created, with the help of the OpenCV Intel Team an easy-to-use high level API for the Dnn Module, added 2 new layers/operations for the OpenCV's ONNX importer and exported 7 new PyTorch Models to ONNX for the OpenCV Model Zoo.
+
+
+#### OpenCV PRs
+1. [Small change to the ONNX Importer error handling](https://github.com/opencv/opencv/pull/14791). This PR never got merged, but we used it locally to evaluate the risk of exporting a given model
+2. [InstanceNorm Layer Support for the ONNX Importer](https://github.com/opencv/opencv/pull/14858)
+3. [Clip Operation Support for the ONNX Importer](https://github.com/opencv/opencv/pull/14959)
+4. [Segmentation Module for the Dnn High Level API](https://github.com/opencv/opencv/pull/15082)
+5. [Generation Module for the Dnn High Level API](https://github.com/opencv/opencv/pull/15081)
+6. [Keypoints Module for the Dnn High Level API](https://github.com/opencv/opencv/pull/15189)
+7. [Samples and tutorials for every module in the High Level API](https://github.com/opencv/opencv/pull/15240)
+
+
+#### OpenCV Extra PRs
+1. [Test Data for InstanceNorm Layer](https://github.com/opencv/opencv_extra/pull/627)
+2. [Test Data for Clip Operation](https://github.com/opencv/opencv_extra/pull/629)
+3. [Test Data for Segmentation Module](https://github.com/opencv/opencv_extra/pull/655)
+4. [Test Data for Generation Module](https://github.com/opencv/opencv_extra/pull/656)
+5. [Test Data for Keypoints Module](https://github.com/opencv/opencv_extra/pull/654)
+
+
+#### Models
+Here is a list containing the links where you can download the exported models and where they were taken from:
+
+|                                                   Model                                                   |                                Download Here                               |
+|:---------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------:|
+| [DcGAN](https://github.com/Natsu6767/DCGAN-PyTorch)                                                       | [Link](https://drive.google.com/open?id=1CucWp0ca5dWVR-o_LEirsicJtSo1gmSp) |
+| [Fast Style Transfer](https://github.com/rrmina/fast-neural-style-pytorch)                                | [Link](https://drive.google.com/open?id=1zMSn44Sd1mHW1FOISSXU5TegrrB-1FaH) |
+| [Denoiser CNN](https://github.com/SaoYan/DnCNN-PyTorch)                                                   | [Link](https://drive.google.com/open?id=11kFC0LQNNmOUFpIyRPFOcZEGWVDn2Z2t) |
+| [Facial Keypoints Detection](https://github.com/ismalakazel/Facial-Keypoint-Detection)                    | [Link](https://drive.google.com/open?id=1etGXT9WQK1KjDkJ0pUTH-CaHHva4p9cY) |
+| [LightWeight Pose Estimation](https://github.com/Daniil-Osokin/lightweight-human-pose-estimation.pytorch) | [Link](https://drive.google.com/open?id=1T2Kq01WXzPMrQdnEOUEiVBhwouW8Pka5) |
+| [ResNext50_32x4d (ImageNet)](https://github.com/pytorch/vision)                                           | [Link](https://drive.google.com/open?id=15CQZ8keVobiFsHhr12Mh2oR-P7sAaUJV) |
+| [Wide Resnet50_2 (ImageNet)](https://github.com/pytorch/vision)                                           | [Link](https://drive.google.com/open?id=1kaoZRvHvhJlLWCSKIkLihxvXzjHc2c5T) |
+
+
+#### Future Work
+Some PRs have not been merged yet and so they will probably undergo some changes, apart from that some future work has been discussed. Mainly, exporting 2 more segmentation models, currently not possible from PyTorch due to the fact that the **F.interpolate()** operation in PyTorch introduces a **Cast** operation when exported to ONNX (details [here](https://discuss.pytorch.org/t/cast-operation-in-onnx/53666/3), and this operation is not currently supported by the OpenCV ONNX importer. Finally, the possibility of the API supporting a straightforward way of chaining modules together has been [discussed](https://github.com/opencv/opencv/pull/14780#issuecomment-516391917), however it seems that is not in OpenCV's interest at the moment and it's beyond the scope of the project. But it would definetly be a nice addition.
